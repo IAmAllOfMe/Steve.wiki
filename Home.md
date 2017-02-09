@@ -1,5 +1,5 @@
 Welcome to the Steve wiki!
 
-Steve is my final year research project. Hopefully one day he will simulate the migration and gravitational interaction of around 50 or so planetary cores with each other, the Sun and the protoplanetary disk over a timescale of around 1 million years in the early days of a fictional solar system.
+Steve is a planetary core in my final year research project. He lives a long time ago in a galaxy far, far away. In Steve's galaxy he is the only planetary core in a protoplanetary disc for the solar system has not yet formed. A gap of nothingness has recently opened up between an inner layer of the disk and the outer layer. Steve is stuck in the outer layer and wants to know how massive he has to be in order to travel through that gap. He also may vary the mass of the disk using his magical Steve powers. The code runs simulations to find this out. 
 
-Currently Steve only simulates a year long orbit of the Earth around the Sun. For the most up to date edition of Steve check out the ConsoleApplication3.cpp file since it is the only one I am editing. ConsoleApplication1 is a complete dud. ConsoleApplication2 does the same thing as ConsoleApplication3, just using an inferior numerical integration method.
+For the most up to date edition of Steve check out the ConsoleApplication3.cpp file since it is the only one I am editing. ConsoleApplication1 is a complete dud. ConsoleApplication2 is a nice little Earth size planet orbiting the Sun - how quaint.
